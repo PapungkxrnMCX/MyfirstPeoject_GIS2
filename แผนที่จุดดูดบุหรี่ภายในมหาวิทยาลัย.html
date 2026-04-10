@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_eb64a4ac8dcc779dccf6fcd3c2717077 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_eb64a4ac8dcc779dccf6fcd3c2717077" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_eb64a4ac8dcc779dccf6fcd3c2717077 = L.map(
+                "map_eb64a4ac8dcc779dccf6fcd3c2717077",
+                {
+                    center: [13.845389, 100.570111],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 17,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_349f072429a0b9e2bc982473343986c6 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_349f072429a0b9e2bc982473343986c6.addTo(map_eb64a4ac8dcc779dccf6fcd3c2717077);
+        
+    
+            var tile_layer_c7125d89e1e956ef0b6ccae149a9229c = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_c7125d89e1e956ef0b6ccae149a9229c.addTo(map_eb64a4ac8dcc779dccf6fcd3c2717077);
+        
+    
+            var tile_layer_584d3af344564a261e72e585fd8d488e = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_584d3af344564a261e72e585fd8d488e.addTo(map_eb64a4ac8dcc779dccf6fcd3c2717077);
+        
+    
+            var tile_layer_634e054e50621061a85896a3a9e40b58 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_634e054e50621061a85896a3a9e40b58.addTo(map_eb64a4ac8dcc779dccf6fcd3c2717077);
+        
+    
+            var tile_layer_6d28949da8f3abb33ea5eb5febed9d1f = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_6d28949da8f3abb33ea5eb5febed9d1f.addTo(map_eb64a4ac8dcc779dccf6fcd3c2717077);
+        
+    
+            var marker_8a41120a9a442f916ea530779cb9a5d6 = L.marker(
+                [13.845232, 100.569935],
+                {
+}
+            ).addTo(map_eb64a4ac8dcc779dccf6fcd3c2717077);
+        
+    
+            var icon_9e93b8c36546fa3bf796365f44a49ae5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "yellow",
+  "iconColor": "white",
+  "icon": "joint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_031a93a200bc276659b542f6246d94f4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bef4193b563be4ba28418451a22369ee = $(`<div id="html_bef4193b563be4ba28418451a22369ee" style="width: 100.0%; height: 100.0%;">จุดดูดบุหรี่หลังตึกชูชาติ</div>`)[0];
+                popup_031a93a200bc276659b542f6246d94f4.setContent(html_bef4193b563be4ba28418451a22369ee);
+            
+        
+
+        marker_8a41120a9a442f916ea530779cb9a5d6.bindPopup(popup_031a93a200bc276659b542f6246d94f4)
+        ;
+
+        
+    
+    
+            marker_8a41120a9a442f916ea530779cb9a5d6.bindTooltip(
+                `<div>
+                     คลิกเพื่อดูข้อมูล
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8a41120a9a442f916ea530779cb9a5d6.setIcon(icon_9e93b8c36546fa3bf796365f44a49ae5);
+            
+    
+            var marker_cfb4a9eae22a0b7f7f092514cc1bc118 = L.marker(
+                [13.845333, 100.569222],
+                {
+}
+            ).addTo(map_eb64a4ac8dcc779dccf6fcd3c2717077);
+        
+    
+            var icon_f134289ab654ecccccc8ace107fe68aa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "yellow",
+  "iconColor": "white",
+  "icon": "joint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e154a441c354b330154e4379bce802c6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ea76417ce33417606cc544778d2d97fc = $(`<div id="html_ea76417ce33417606cc544778d2d97fc" style="width: 100.0%; height: 100.0%;">ห้องดูดบุหรี่สวนโยธา</div>`)[0];
+                popup_e154a441c354b330154e4379bce802c6.setContent(html_ea76417ce33417606cc544778d2d97fc);
+            
+        
+
+        marker_cfb4a9eae22a0b7f7f092514cc1bc118.bindPopup(popup_e154a441c354b330154e4379bce802c6)
+        ;
+
+        
+    
+    
+            marker_cfb4a9eae22a0b7f7f092514cc1bc118.bindTooltip(
+                `<div>
+                     คลิกเพื่อดูข้อมูล
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cfb4a9eae22a0b7f7f092514cc1bc118.setIcon(icon_f134289ab654ecccccc8ace107fe68aa);
+            
+    
+            var marker_0fc683fb6cd6b0a49e0bdd49192d3e5b = L.marker(
+                [13.845473, 100.56855],
+                {
+}
+            ).addTo(map_eb64a4ac8dcc779dccf6fcd3c2717077);
+        
+    
+            var icon_3095941f5d059bc4db34caf030e0e240 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "yellow",
+  "iconColor": "white",
+  "icon": "joint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_702bff6d2bd802792e83c13b72cbcc7d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_193cb55f2c92bb3ca314bf13df8fb26e = $(`<div id="html_193cb55f2c92bb3ca314bf13df8fb26e" style="width: 100.0%; height: 100.0%;">สวนสูบบุหรี่หลังตึกเครื่องกล</div>`)[0];
+                popup_702bff6d2bd802792e83c13b72cbcc7d.setContent(html_193cb55f2c92bb3ca314bf13df8fb26e);
+            
+        
+
+        marker_0fc683fb6cd6b0a49e0bdd49192d3e5b.bindPopup(popup_702bff6d2bd802792e83c13b72cbcc7d)
+        ;
+
+        
+    
+    
+            marker_0fc683fb6cd6b0a49e0bdd49192d3e5b.bindTooltip(
+                `<div>
+                     คลิกเพื่อดูข้อมูล
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0fc683fb6cd6b0a49e0bdd49192d3e5b.setIcon(icon_3095941f5d059bc4db34caf030e0e240);
+            
+    
+            var marker_408862a912356cf9a931009fc5a486a5 = L.marker(
+                [13.845279, 100.56823],
+                {
+}
+            ).addTo(map_eb64a4ac8dcc779dccf6fcd3c2717077);
+        
+    
+            var icon_0895b95b2fd5f2d40ab6feaa179cabb7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "yellow",
+  "iconColor": "white",
+  "icon": "joint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8ddc0a68641d956d9d3c5dd3062c98ef = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eaf8a76d7956d6517cebaa45c084d9ac = $(`<div id="html_eaf8a76d7956d6517cebaa45c084d9ac" style="width: 100.0%; height: 100.0%;">ห้องดูดบุหรี่ตึกเครื่องกล</div>`)[0];
+                popup_8ddc0a68641d956d9d3c5dd3062c98ef.setContent(html_eaf8a76d7956d6517cebaa45c084d9ac);
+            
+        
+
+        marker_408862a912356cf9a931009fc5a486a5.bindPopup(popup_8ddc0a68641d956d9d3c5dd3062c98ef)
+        ;
+
+        
+    
+    
+            marker_408862a912356cf9a931009fc5a486a5.bindTooltip(
+                `<div>
+                     คลิกเพื่อดูข้อมูล
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_408862a912356cf9a931009fc5a486a5.setIcon(icon_0895b95b2fd5f2d40ab6feaa179cabb7);
+            
+    
+            var marker_7e27daf0a359709a3c45e9b8f5f80c37 = L.marker(
+                [13.8498083, 100.5693897],
+                {
+}
+            ).addTo(map_eb64a4ac8dcc779dccf6fcd3c2717077);
+        
+    
+            var icon_2dae3eda768eff7a59208a26442e507b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "yellow",
+  "iconColor": "white",
+  "icon": "joint",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_adee73472062da985193c135127ff546 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7769ab5c61c66a1195ca6b69f6b155cf = $(`<div id="html_7769ab5c61c66a1195ca6b69f6b155cf" style="width: 100.0%; height: 100.0%;">จุดดูดบุหรี่ที่ตึก ศร.4</div>`)[0];
+                popup_adee73472062da985193c135127ff546.setContent(html_7769ab5c61c66a1195ca6b69f6b155cf);
+            
+        
+
+        marker_7e27daf0a359709a3c45e9b8f5f80c37.bindPopup(popup_adee73472062da985193c135127ff546)
+        ;
+
+        
+    
+    
+            marker_7e27daf0a359709a3c45e9b8f5f80c37.bindTooltip(
+                `<div>
+                     คลิกเพื่อดูข้อมูล
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7e27daf0a359709a3c45e9b8f5f80c37.setIcon(icon_2dae3eda768eff7a59208a26442e507b);
+            
+    
+            var layer_control_8ac41efe0772655d6a552aaaf43d38a3_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_349f072429a0b9e2bc982473343986c6,
+                    "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e16\u0e19\u0e19\u0e1b\u0e01\u0e15\u0e34" : tile_layer_c7125d89e1e956ef0b6ccae149a9229c,
+                    "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e2a\u0e35\u0e02\u0e32\u0e27" : tile_layer_584d3af344564a261e72e585fd8d488e,
+                    "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e2a\u0e35\u0e14\u0e33" : tile_layer_634e054e50621061a85896a3a9e40b58,
+                    "\u0e20\u0e32\u0e1e\u0e14\u0e32\u0e27\u0e40\u0e17\u0e35\u0e22\u0e21 (Esri)" : tile_layer_6d28949da8f3abb33ea5eb5febed9d1f,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_8ac41efe0772655d6a552aaaf43d38a3 = L.control.layers(
+                layer_control_8ac41efe0772655d6a552aaaf43d38a3_layers.base_layers,
+                layer_control_8ac41efe0772655d6a552aaaf43d38a3_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_eb64a4ac8dcc779dccf6fcd3c2717077);
+
+        
+</script>
+</html>
